@@ -139,7 +139,7 @@ public class ExamImpl implements Exam, Serializable{
 	public String openGuidaTecnica(String prova,int valueBelt){
 		
 		valueBelt++;
-		return "res\\guidatecnica\\"+valueBelt+""+prova+".png";	
+		return "resource/guidatecnica/"+valueBelt+""+prova+".png";	
 	}
 	
 	public String setDate(){
