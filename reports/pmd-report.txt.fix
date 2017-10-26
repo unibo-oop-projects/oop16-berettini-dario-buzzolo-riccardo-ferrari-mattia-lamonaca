@@ -1,0 +1,157 @@
+Violated encapsulation: 0
+
+Poor design: 4
+src/application/Launcher.java:10:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/controller/FightControllerImpl.java:14:	Perhaps 'fightPanel' could be replaced by a local variable.
+src/controller/FormControllerImpl.java:17:	Perhaps 'formPanel' could be replaced by a local variable.
+src/controller/MainControllerImpl.java:21:	Perhaps 'panel' could be replaced by a local variable.
+
+Very bad code practices and potential bugs: 5
+src/controller/MainControllerImpl.java:40:	Avoid unused local variables such as 'examController'.
+src/controller/MainControllerImpl.java:48:	Avoid unused local variables such as 'fightController'.
+src/controller/MainControllerImpl.java:57:	Avoid unused local variables such as 'formController'.
+src/model/ExamDoneImpl.java:16:	Overridable method 'setListaMaestri' called during object construction
+src/model/ExamDoneImpl.java:17:	Overridable method 'setListaAtleti' called during object construction
+
+Bad exception handling: 0
+
+Portability issues: 0
+
+Bad naming: 5
+src/model/Athlete.java:55:	A getX() method which returns a boolean should be named isX()
+src/model/AthleteImpl.java:96:	A getX() method which returns a boolean should be named isX()
+src/model/Fight.java:37:	Variables should start with a lowercase character, 'Sound' starts with uppercase character.
+src/view/StampaStorico.java:12:	Method names should not start with capital letters
+src/view/StampaStorico.java:14:	Method names should not start with capital letters
+
+Bad code practices: 21
+src/controller/FormController.java:49:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/controller/FormControllerImpl.java:59:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDone.java:7:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDone.java:9:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDone.java:11:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDone.java:13:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDoneImpl.java:9:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDoneImpl.java:10:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDoneImpl.java:14:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDoneImpl.java:14:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDoneImpl.java:21:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDoneImpl.java:24:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDoneImpl.java:27:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/ExamDoneImpl.java:30:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/Fight.java:49:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/Fight.java:54:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/Fight.java:63:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/Form.java:22:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/model/Form.java:36:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/view/StampaStorico.java:12:	Avoid using implementation types like 'ArrayList'; use the interface instead
+src/view/StampaStorico.java:14:	Avoid using implementation types like 'ArrayList'; use the interface instead
+
+Magic numbers: 0
+
+Use modern Java: 0
+
+Performance and resource waste: 0
+
+Potentially dangerous side effects: 0
+
+Use final: 79
+src/application/Launcher.java:12:	Parameter 'args' is not assigned and could be declared final
+src/application/Launcher.java:14:	Local variable 'p' could be declared final
+src/application/Launcher.java:16:	Local variable 'tkdPlatform' could be declared final
+src/application/Launcher.java:18:	Local variable 'mainController' could be declared final
+src/controller/FightControllerImpl.java:13:	Private field 'modelFight' could be made final; it is only initialized in the declaration or constructor.
+src/controller/FightControllerImpl.java:14:	Private field 'fightPanel' could be made final; it is only initialized in the declaration or constructor.
+src/controller/FightControllerImpl.java:16:	Parameter 'fightPanel2' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:16:	Parameter 'modelFight2' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:23:	Parameter 'cognome1' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:23:	Parameter 'cognome2' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:25:	Local variable 'startedFight' could be declared final
+src/controller/FightControllerImpl.java:32:	Local variable 'storico' could be declared final
+src/controller/FightControllerImpl.java:38:	Parameter 'punti' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:43:	Parameter 'punti' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:48:	Parameter 'warnings' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:53:	Parameter 'warnings' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:58:	Parameter 'file' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:73:	Parameter 'atleta1' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:73:	Parameter 'atleta2' is not assigned and could be declared final
+src/controller/FightControllerImpl.java:73:	Parameter 'risultato' is not assigned and could be declared final
+src/controller/FormControllerImpl.java:16:	Private field 'modelForm' could be made final; it is only initialized in the declaration or constructor.
+src/controller/FormControllerImpl.java:17:	Private field 'formPanel' could be made final; it is only initialized in the declaration or constructor.
+src/controller/FormControllerImpl.java:19:	Parameter 'formPanel2' is not assigned and could be declared final
+src/controller/FormControllerImpl.java:19:	Parameter 'modelForm2' is not assigned and could be declared final
+src/controller/FormControllerImpl.java:26:	Parameter 'cintura' is not assigned and could be declared final
+src/controller/FormControllerImpl.java:26:	Parameter 'cognome' is not assigned and could be declared final
+src/controller/FormControllerImpl.java:26:	Parameter 'forma' is not assigned and could be declared final
+src/controller/FormControllerImpl.java:26:	Parameter 'nome' is not assigned and could be declared final
+src/controller/FormControllerImpl.java:28:	Local variable 'formStarted' could be declared final
+src/controller/FormControllerImpl.java:34:	Local variable 'storico' could be declared final
+src/controller/FormControllerImpl.java:39:	Parameter 'punti' is not assigned and could be declared final
+src/controller/FormControllerImpl.java:49:	Parameter 'atleta' is not assigned and could be declared final
+src/controller/MainControllerImpl.java:20:	Private field 'modelTkd' could be made final; it is only initialized in the declaration or constructor.
+src/controller/MainControllerImpl.java:21:	Private field 'panel' could be made final; it is only initialized in the declaration or constructor.
+src/controller/MainControllerImpl.java:23:	Parameter 'modelTkd' is not assigned and could be declared final
+src/controller/MainControllerImpl.java:23:	Parameter 'panel' is not assigned and could be declared final
+src/controller/MainControllerImpl.java:30:	Parameter 'password' is not assigned and could be declared final
+src/controller/MainControllerImpl.java:30:	Parameter 'username' is not assigned and could be declared final
+src/controller/MainControllerImpl.java:37:	Local variable 'examModel' could be declared final
+src/controller/MainControllerImpl.java:38:	Local variable 'examView' could be declared final
+src/controller/MainControllerImpl.java:40:	Local variable 'examController' could be declared final
+src/controller/MainControllerImpl.java:45:	Local variable 'modelFight' could be declared final
+src/controller/MainControllerImpl.java:46:	Local variable 'fightPanel' could be declared final
+src/controller/MainControllerImpl.java:48:	Local variable 'fightController' could be declared final
+src/controller/MainControllerImpl.java:54:	Local variable 'modelForm' could be declared final
+src/controller/MainControllerImpl.java:55:	Local variable 'formPanel' could be declared final
+src/controller/MainControllerImpl.java:57:	Local variable 'formController' could be declared final
+src/model/AthleteImpl.java:19:	Parameter 'belt' is not assigned and could be declared final
+src/model/AthleteImpl.java:19:	Parameter 'name' is not assigned and could be declared final
+src/model/AthleteImpl.java:19:	Parameter 'surname' is not assigned and could be declared final
+src/model/AthleteImpl.java:30:	Parameter 'belt' is not assigned and could be declared final
+src/model/AthleteImpl.java:30:	Parameter 'forma' is not assigned and could be declared final
+src/model/AthleteImpl.java:30:	Parameter 'name' is not assigned and could be declared final
+src/model/AthleteImpl.java:30:	Parameter 'surname' is not assigned and could be declared final
+src/model/AthleteImpl.java:30:	Parameter 'votoForma' is not assigned and could be declared final
+src/model/AthleteImpl.java:57:	Parameter 'indice' is not assigned and could be declared final
+src/model/AthleteImpl.java:57:	Parameter 'voto' is not assigned and could be declared final
+src/model/AthleteImpl.java:62:	Parameter 'indice' is not assigned and could be declared final
+src/model/AthleteImpl.java:84:	Parameter 'voto' is not assigned and could be declared final
+src/model/ExamDoneImpl.java:12:	Private field 'dataS' could be made final; it is only initialized in the declaration or constructor.
+src/model/ExamDoneImpl.java:14:	Parameter 'data' is not assigned and could be declared final
+src/model/ExamDoneImpl.java:14:	Parameter 'listaAtleti' is not assigned and could be declared final
+src/model/ExamDoneImpl.java:14:	Parameter 'listaMaestri' is not assigned and could be declared final
+src/model/ExamDoneImpl.java:24:	Parameter 'listaAtleti' is not assigned and could be declared final
+src/model/ExamDoneImpl.java:30:	Parameter 'listaMaestri' is not assigned and could be declared final
+src/model/MasterImpl.java:13:	Parameter 'dan' is not assigned and could be declared final
+src/model/MasterImpl.java:13:	Parameter 'name' is not assigned and could be declared final
+src/model/MasterImpl.java:13:	Parameter 'surname' is not assigned and could be declared final
+src/model/MatchImpl.java:8:	Private field 'atleta1' could be made final; it is only initialized in the declaration or constructor.
+src/model/MatchImpl.java:9:	Private field 'atleta2' could be made final; it is only initialized in the declaration or constructor.
+src/model/MatchImpl.java:10:	Private field 'risultato' could be made final; it is only initialized in the declaration or constructor.
+src/model/MatchImpl.java:12:	Parameter 'atleta1' is not assigned and could be declared final
+src/model/MatchImpl.java:12:	Parameter 'atleta2' is not assigned and could be declared final
+src/model/MatchImpl.java:12:	Parameter 'risultato' is not assigned and could be declared final
+src/model/TableMouseListener.java:11:	Private field 'table' could be made final; it is only initialized in the declaration or constructor.
+src/model/TableMouseListener.java:13:	Parameter 'table' is not assigned and could be declared final
+src/model/TableMouseListener.java:18:	Parameter 'event' is not assigned and could be declared final
+src/model/TableMouseListener.java:20:	Local variable 'point' could be declared final
+src/model/TableMouseListener.java:21:	Local variable 'currentRow' could be declared final
+
+Complex code: 0
+
+Concurrency issues: 0
+
+Testing issues: 0
+
+Android-specific issues: 0
+
+Javadoc issues: 0
+
+Bad indentation: 0
+
+Inconsistent spacing: 0
+
+Minor issues: 1
+src/view/StampaStorico.java:16:	Consider using varargs for methods or constructors which take an array the last parameter.
+
+Other errors: 0
+

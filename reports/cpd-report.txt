@@ -1,0 +1,474 @@
+Found a 45 line (340 tokens) duplication in the following files: 
+Starting at line 28 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertAthleteImpl.java
+Starting at line 29 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertMasterImpl.java
+
+		this.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+		this.setVisible(true);
+		this.setResizable(false);
+		this.setBounds(100, 100, 500, 600);
+		mainPanel.setBorder(new EmptyBorder(5, 5, 5, 5));
+		this.setContentPane(mainPanel);
+		mainPanel.setLayout(null);
+		
+		titlePanel.setForeground(new Color(0, 0, 0));
+		titlePanel.setBounds(150, 50, 300, 40);
+		titlePanel.setFont(new Font("Arial", Font.BOLD, 20));
+		titlePanel.setOpaque(true);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(titlePanel);
+		
+		displayName.setForeground(new Color(0, 0, 0));
+		displayName.setBounds(40, 150, 100, 40);
+		displayName.setFont(new Font("Arial", Font.BOLD, 15));
+		displayName.setOpaque(true);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(displayName);
+		
+		name.setForeground(new Color(0, 0, 0));
+		name.setBounds(150, 150, 300, 40);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(name);
+		
+		displaySurname.setForeground(new Color(0, 0, 0));
+		displaySurname.setBounds(40, 230, 100, 40);
+		displaySurname.setFont(new Font("Arial", Font.BOLD, 15));
+		displaySurname.setOpaque(true);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(displaySurname);
+		
+		surname.setForeground(new Color(0, 0, 0));
+		surname.setBounds(150, 230, 300, 40);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(surname);
+		
+		displayDan.setForeground(new Color(0, 0, 0));
+		displayDan.setBounds(40, 310, 100, 40);
+		displayDan.setFont(new Font("Arial", Font.BOLD, 15));
+		displayDan.setOpaque(true);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(displayDan);
+=====================================================================
+Found a 46 line (317 tokens) duplication in the following files: 
+Starting at line 167 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/VotiEsameImpl.java
+Starting at line 241 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/VotiEsameImpl.java
+
+				mainPanel.add(forma);
+				
+				for(int i=0; i<listaMaestri.size();i++){
+
+					nomiMaestri[i] = new JLabel(listaMaestri.get(i).getSurname());
+					SpinnerModel modelJS = new SpinnerNumberModel(5,1,10,1);
+					JSpinner spinner = new JSpinner(modelJS);
+					((DefaultEditor)spinner.getEditor()).getTextField().setEditable(false);
+					listaText.add(spinner);
+				}
+				int h = 110;
+				for(JLabel l : nomiMaestri){	
+					l.setForeground(new Color(0, 0, 0));
+					l.setBounds(150, h, 100, 40);
+					l.setFont(new Font("Arial", Font.BOLD, 15));
+					// name.setBackground(new Color(255, 255, 255));
+					mainPanel.add(l);
+					h+= 50;
+				}
+				h = 110;
+				for(JSpinner s : listaText){
+					s.setForeground(new Color(0, 0, 0));
+					s.setBounds(270, h, 70, 40);
+					s.setFont(new Font("Arial", Font.BOLD, 15));
+					// name.setBackground(new Color(255, 255, 255));
+					mainPanel.add(s);
+					h += 50;
+				}
+				h = 110;
+				
+				submit.setForeground(new Color(0, 0, 0));
+				submit.setBounds(260, 410, 100, 40);
+				submit.setFont(new Font("Arial", Font.BOLD, 15));
+				// name.setBackground(new Color(255, 255, 255));
+				mainPanel.add(submit);
+				
+				submit.addActionListener(a->{
+					guida.dispose();
+					Integer sum = 0;
+					for(JSpinner b: listaText){
+						
+						sum +=  Integer.parseInt(b.getValue().toString());			
+					}
+					
+					sum = sum / listaMaestri.size();
+					atleta.setVoto(1, sum);
+=====================================================================
+Found a 43 line (288 tokens) duplication in the following files: 
+Starting at line 97 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/VotiEsameImpl.java
+Starting at line 167 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/VotiEsameImpl.java
+Starting at line 241 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/VotiEsameImpl.java
+
+				mainPanel.add(calci);
+				
+				for(int i=0; i<listaMaestri.size();i++){
+
+					nomiMaestri[i] = new JLabel(listaMaestri.get(i).getSurname());
+					SpinnerModel modelJS = new SpinnerNumberModel(5,1,10,1);
+					JSpinner spinner = new JSpinner(modelJS);
+					((DefaultEditor)spinner.getEditor()).getTextField().setEditable(false);
+					listaText.add(spinner);
+				}
+				
+				int h = 110;
+				for(JLabel l : nomiMaestri){	
+					l.setForeground(new Color(0, 0, 0));
+					l.setBounds(150, h, 100, 40);
+					l.setFont(new Font("Arial", Font.BOLD, 15));
+					// name.setBackground(new Color(255, 255, 255));
+					mainPanel.add(l);
+					h+= 50;
+				}
+				h = 110;
+				for(JSpinner s : listaText){
+					s.setForeground(new Color(0, 0, 0));
+					s.setBounds(270, h, 70, 40);
+					s.setFont(new Font("Arial", Font.BOLD, 15));
+					// name.setBackground(new Color(255, 255, 255));
+					mainPanel.add(s);
+					h += 50;
+				}
+				h = 110;
+				
+				submit.setForeground(new Color(0, 0, 0));
+				submit.setBounds(260, 410, 100, 40);
+				submit.setFont(new Font("Arial", Font.BOLD, 15));
+				// name.setBackground(new Color(255, 255, 255));
+				mainPanel.add(submit);
+				
+				submit.addActionListener(a->{
+					guida.dispose();
+					Integer sum = 0;
+					for(JSpinner b: listaText){
+						
+						sum =sum + Integer.parseInt(b.getValue().toString());					
+=====================================================================
+Found a 9 line (125 tokens) duplication in the following files: 
+Starting at line 472 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 493 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+
+					if(bluePoints<10){
+						puntiBluImageDecine.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource("/puntitaekwondo/0_blue.png")));
+						puntiBluImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreBlue(bluePoints)[0])));
+					}else{
+						puntiBluImageDecine.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreBlue(bluePoints)[0])));
+						puntiBluImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreBlue(bluePoints)[1])));
+					}
+				}
+				if(opDone.get(opDone.size()-1)==1){				
+=====================================================================
+Found a 10 line (125 tokens) duplication in the following files: 
+Starting at line 482 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 504 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+
+					if(redPoints<10){
+						puntiRossoImageDecine.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource("/puntitaekwondo/0_red.png")));
+						puntiRossoImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreRed(redPoints)[0])));
+					}else{
+						puntiRossoImageDecine.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreRed(redPoints)[0])));
+						puntiRossoImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreRed(redPoints)[1])));
+						
+					}
+				}
+				if(opDone.get(opDone.size()-1)==2){
+=====================================================================
+Found a 9 line (103 tokens) duplication in the following files: 
+Starting at line 342 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 371 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+
+			if(bluePoints<99){
+				if(bluePoints<10){
+					puntiBluImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreBlue(bluePoints)[0])));
+				}else{
+					puntiBluImageDecine.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreBlue(bluePoints)[0])));
+					puntiBluImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreBlue(bluePoints)[1])));
+	
+				}
+				opDone.add(0);
+=====================================================================
+Found a 9 line (103 tokens) duplication in the following files: 
+Starting at line 357 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 387 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+
+			if(redPoints<99){
+				if(redPoints<10){
+					puntiRossoImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreRed(redPoints)[0])));
+				}else{
+					puntiRossoImageDecine.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreRed(redPoints)[0])));
+					puntiRossoImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreRed(redPoints)[1])));
+					
+				}
+				opDone.add(1);
+=====================================================================
+Found a 13 line (95 tokens) duplication in the following files: 
+Starting at line 89 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertAthleteImpl.java
+Starting at line 90 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertMasterImpl.java
+
+		insertAthlete.addActionListener(e->{
+			if(name.getText().isEmpty()
+					|| surname.getText().isEmpty()){
+				JFrame frame = new JFrame("Errore");			   
+			    JOptionPane.showMessageDialog(frame,
+			      "Dati non inseriti!");				
+			}else if(!name.getText().matches("[A-Za-z]+")
+					|| !surname.getText().matches("[A-Za-z]+")){
+				JFrame frame = new JFrame("Errore");			   
+			    JOptionPane.showMessageDialog(frame,
+			      "Valori non consentiti!");	
+			}else{
+				examController.insertAthlete(
+=====================================================================
+Found a 6 line (85 tokens) duplication in the following files: 
+Starting at line 344 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 373 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 474 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 495 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+
+					puntiBluImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreBlue(bluePoints)[0])));
+				}else{
+					puntiBluImageDecine.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreBlue(bluePoints)[0])));
+					puntiBluImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreBlue(bluePoints)[1])));
+	
+				}
+=====================================================================
+Found a 6 line (85 tokens) duplication in the following files: 
+Starting at line 359 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 389 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 484 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 506 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+
+					puntiRossoImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreRed(redPoints)[0])));
+				}else{
+					puntiRossoImageDecine.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreRed(redPoints)[0])));
+					puntiRossoImage.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.fightController.getScoreRed(redPoints)[1])));
+					
+				}
+=====================================================================
+Found a 6 line (84 tokens) duplication in the following files: 
+Starting at line 196 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormStartedPanelImpl.java
+Starting at line 217 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormStartedPanelImpl.java
+Starting at line 237 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormStartedPanelImpl.java
+
+					puntiDecine.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.formController.getScoreRed(puntiTotali)[0])));
+					puntiUnita.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.formController.getScoreRed(puntiTotali)[1])));
+					puntiDecimi.setIcon(new ImageIcon(FightStartedPanelImpl.class.getResource(this.formController.getScoreRed(puntiTotali)[2])));
+				}
+			}
+		);
+=====================================================================
+Found a 11 line (83 tokens) duplication in the following files: 
+Starting at line 29 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightPanelImpl.java
+Starting at line 42 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormPanelImpl.java
+
+		this.setBounds(100, 100, 500, 450);
+		mainPanel.setBorder(new EmptyBorder(5, 5, 5, 5));
+		this.setContentPane(mainPanel);
+		mainPanel.setLayout(null);
+				
+		titlePanel.setForeground(new Color(0, 0, 0));
+		titlePanel.setBounds(150, 30, 300, 40);
+		titlePanel.setFont(new Font("Arial", Font.BOLD, 20));
+		titlePanel.setOpaque(true);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(titlePanel);
+=====================================================================
+Found a 11 line (81 tokens) duplication in the following files: 
+Starting at line 38 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormPanelImpl.java
+Starting at line 27 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertAthleteImpl.java
+
+		super("Forma");
+		this.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+		this.setVisible(true);
+		this.setResizable(false);
+		this.setBounds(100, 100, 500, 600);
+		mainPanel.setBorder(new EmptyBorder(5, 5, 5, 5));
+		this.setContentPane(mainPanel);
+		mainPanel.setLayout(null);
+	
+		titlePanel.setForeground(new Color(0, 0, 0));
+		titlePanel.setBounds(150, 30, 300, 40);
+=====================================================================
+Found a 13 line (81 tokens) duplication in the following files: 
+Starting at line 183 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormStartedPanelImpl.java
+Starting at line 204 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormStartedPanelImpl.java
+Starting at line 224 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormStartedPanelImpl.java
+
+				if(puntiTotali-1<=0){
+					puntiTotali=0;
+					JFrame frame = new JFrame("Errore");			   
+				    JOptionPane.showMessageDialog(frame,
+				      "Prova terminata. Voto minimo.");	
+				    timer.cancel();
+					atleta = new AthleteImpl(nome.getText(), cognome.getText(), cintura, forma.getText(), (double)puntiTotali/10);
+					formController.addAtleta(atleta);
+					formController.addListaAtletiFile();	
+					dispose();
+					
+				}else{
+					puntiTotali = puntiTotali-1;
+=====================================================================
+Found a 10 line (80 tokens) duplication in the following files: 
+Starting at line 39 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormPanelImpl.java
+Starting at line 29 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertMasterImpl.java
+
+		this.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+		this.setVisible(true);
+		this.setResizable(false);
+		this.setBounds(100, 100, 500, 600);
+		mainPanel.setBorder(new EmptyBorder(5, 5, 5, 5));
+		this.setContentPane(mainPanel);
+		mainPanel.setLayout(null);
+	
+		titlePanel.setForeground(new Color(0, 0, 0));
+		titlePanel.setBounds(150, 30, 300, 40);
+=====================================================================
+Found a 12 line (63 tokens) duplication in the following files: 
+Starting at line 545 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FightStartedPanelImpl.java
+Starting at line 241 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormStartedPanelImpl.java
+
+		round.setText("    R - "+ ++nRound);
+		KeyEventDispatcher keyEventDispatcher =   new KeyEventDispatcher(){
+            public boolean dispatchKeyEvent(KeyEvent e) 
+            {
+                 if (e.getID()== KeyEvent.KEY_TYPED)
+                 {
+                     String key = "" + e.getKeyChar();
+                     
+                     if (key.equalsIgnoreCase("T"))
+                     {
+                         start.doClick();
+                     } else if (key.equalsIgnoreCase("Y"))
+=====================================================================
+Found a 8 line (63 tokens) duplication in the following files: 
+Starting at line 22 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormPanelImpl.java
+Starting at line 17 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertAthleteImpl.java
+
+	private final JButton storico = new JButton("Storico");
+	private final JTextField name = new JTextField(20);
+	private final JTextField surname = new JTextField(20);
+	private final JLabel titlePanel = new JLabel("Inserimento Studente");
+	private final JLabel displayName = new JLabel("Nome :");
+	private final JLabel displaySurname = new JLabel("Cognome :");
+	private final JLabel displayDan= new JLabel("Cintura :");
+	private final JLabel displayForm= new JLabel("Forma :");
+=====================================================================
+Found a 10 line (57 tokens) duplication in the following files: 
+Starting at line 79 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/VotiEsameImpl.java
+Starting at line 149 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/VotiEsameImpl.java
+Starting at line 219 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/VotiEsameImpl.java
+
+			submitCalci.addActionListener(e->{
+				
+				submitCalci.setEnabled(false);
+				submitCombattimento.setEnabled(false);
+				submitForma.setEnabled(false);
+				
+				guida = new JFrame();
+				JPanel mainGuida = new JPanel();
+				guida.add(mainGuida);
+				mainGuida.add(new JLabel(new ImageIcon(examController.openGuidaTecnica("calcio",atleta.getBelt().getValue()))));
+=====================================================================
+Found a 3 line (56 tokens) duplication in the following files: 
+Starting at line 102 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/ExamStartedImpl.java
+Starting at line 109 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/ExamStartedImpl.java
+
+				        		if(examController.getAthletes().get(i).getName().equals(nome) 
+				        				&& examController.getAthletes().get(i).getSurname().equals(cognome) &&
+				        				examController.getAthletes().get(i).getAvanzamento() != 3){
+=====================================================================
+Found a 8 line (53 tokens) duplication in the following files: 
+Starting at line 48 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormPanelImpl.java
+Starting at line 37 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertAthleteImpl.java
+Starting at line 38 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertMasterImpl.java
+
+		titlePanel.setBounds(150, 30, 300, 40);
+		titlePanel.setFont(new Font("Arial", Font.BOLD, 20));
+		titlePanel.setOpaque(true);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(titlePanel);
+		
+		displayName.setForeground(new Color(0, 0, 0));
+		displayName.setBounds(40, 100, 100, 40);
+=====================================================================
+Found a 8 line (53 tokens) duplication in the following files: 
+Starting at line 55 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormPanelImpl.java
+Starting at line 44 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertAthleteImpl.java
+Starting at line 45 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertMasterImpl.java
+
+		displayName.setBounds(40, 100, 100, 40);
+		displayName.setFont(new Font("Arial", Font.BOLD, 15));
+		displayName.setOpaque(true);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(displayName);
+		
+		name.setForeground(new Color(0, 0, 0));
+		name.setBounds(150, 100, 300, 40);
+=====================================================================
+Found a 8 line (53 tokens) duplication in the following files: 
+Starting at line 67 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormPanelImpl.java
+Starting at line 56 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertAthleteImpl.java
+Starting at line 57 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertMasterImpl.java
+
+		displaySurname.setBounds(40, 180, 100, 40);
+		displaySurname.setFont(new Font("Arial", Font.BOLD, 15));
+		displaySurname.setOpaque(true);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(displaySurname);
+		
+		surname.setForeground(new Color(0, 0, 0));
+		surname.setBounds(150, 180, 300, 40);
+=====================================================================
+Found a 8 line (53 tokens) duplication in the following files: 
+Starting at line 91 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormPanelImpl.java
+Starting at line 68 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertAthleteImpl.java
+
+		displayDan.setBounds(40, 340, 100, 40);
+		displayDan.setFont(new Font("Arial", Font.BOLD, 15));
+		displayDan.setOpaque(true);
+		// name.setBackground(new Color(255, 255, 255));
+		mainPanel.add(displayDan);
+		
+		beltList.setForeground(new Color(0, 0, 0));
+		beltList.setBounds(150, 340, 300, 40);
+=====================================================================
+Found a 10 line (51 tokens) duplication in the following files: 
+Starting at line 164 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/ExamStartedImpl.java
+Starting at line 269 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/FormStartedPanelImpl.java
+
+		SwingUtilities.updateComponentTreeUI(this);	
+		this.setLocationRelativeTo(null);
+		this.setDefaultCloseOperation(DO_NOTHING_ON_CLOSE);
+		this.addWindowListener(new WindowAdapter() {
+
+			  @Override
+			  public void windowClosing(WindowEvent we)
+			  { 
+			    String ObjButtons[] = {"Si","No"};
+			    int PromptResult = JOptionPane.showOptionDialog(null, 
+=====================================================================
+Found a 17 line (51 tokens) duplication in the following files: 
+Starting at line 105 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertAthleteImpl.java
+Starting at line 107 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-berettini-dario-buzzolo-riccardo-ferrari-mattia-lamonaca/src/view/InsertMasterImpl.java
+
+				examController.updateAthlete();
+				name.setText("");
+				surname.setText("");
+			}
+		});
+		undo.addActionListener(e->{
+			
+			dispose();
+			
+		});
+		this.setLocationRelativeTo(null);
+	}
+	
+	public void addObserver(ExamController controller) {
+		this.examController = controller;
+	}
+}
